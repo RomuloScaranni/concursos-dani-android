@@ -1,0 +1,4 @@
+plugins { id 'com.android.application' }
+android { namespace 'br.com.concursosparadani'; compileSdk 35
+ defaultConfig { applicationId 'br.com.concursosparadani.online'; minSdk 23; targetSdk 34; versionCode 1; versionName '1.0-online' }
+}

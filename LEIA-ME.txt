@@ -1,0 +1,7 @@
+CONCURSOS PARA DANI ONLINE
+Projeto Android (nao e APK compilado).
+Crie um novo repositorio privado, envie build.gradle, settings.gradle, app/ e LEIA-ME.txt.
+Crie .github/workflows/build-apk.yml com o conteudo do arquivo incluido (se nao tiver sido enviado).
+Actions > Gerar APK Android > Run workflow. Ao concluir, baixe Concursos-para-Dani-Online em Artifacts, extraia e instale app-debug.apk.
+O app abre https://concursos-dani-ia.netlify.app/ e usa o site atualizado a cada abertura a frio. Requer internet; o site precisa permitir acesso ao usuario.
+O identificador Android e diferente do app anterior, para evitar conflito de assinatura e preservar a instalacao antiga. Dados locais nao migram automaticamente. APK debug para testes. Exportacoes blob (PDF/JSON salvos pelo site) ainda nao implementadas no WebView; testar importacao, links, armazenamento e IA no celular.
